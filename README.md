@@ -12,9 +12,9 @@ YandexGame: https://yandex.com/games/app/232955?lang=en
 
 * * *
 
-⏳ Time until vacation { ████████████████████████████▁▁ } 95.10 %
+⏳ Time until vacation { ████████████████████████████▁▁ } 95.34 %
 ---
-⏰ Updated on Mon, 14 Dec 2026 02:59:13 GMT
+⏰ Updated on Tue, 15 Dec 2026 00:00:35 GMT
 
 
 <p align="center">
